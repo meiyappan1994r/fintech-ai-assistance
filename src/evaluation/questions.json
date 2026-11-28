@@ -1,0 +1,5 @@
+[
+  {"question":"How many days of annual leave are provided?","role":"employee","expected_source":"leave_policy.md"},
+  {"question":"How should an employee report a suspected phishing email?","role":"employee","expected_source":"it_security_policy.md"},
+  {"question":"Who approves access to restricted systems?","role":"it","expected_source":"access_management_sop.md"}
+]
